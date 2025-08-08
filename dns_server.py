@@ -10,6 +10,7 @@ import socket
 import struct
 import time
 import gc
+import dns_list
 
 class DNSServer:
     """DNS服务器类"""
@@ -21,13 +22,7 @@ class DNSServer:
         self.running = False
         
         # DNS记录映射表
-        self.dns_records = {
-            # 将所有域名解析到ESP32的IP地址
-            'example.com': '192.168.4.1',
-            'www.example.com': '192.168.4.1',
-            'dns.msftncsi.com': '131.107.255.255',
-            '*.local': '192.168.4.1',  # 通配符匹配
-        }
+        self.dns_records = dns_list.DNS_LIST
         
         # 默认DNS服务器（用于转发查询）
         self.upstream_dns = '8.8.8.8'
