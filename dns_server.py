@@ -1,6 +1,6 @@
 #Author : iw0雨渊(Gitee:@wth_iw0)
 #Date : 2025.8.8
-#Description : A project to transcribe novels from https://book.sfacg.com/
+#Description : DNS Server Based on Micropython.This project can provide assistance for DNS Spoofing,Evil Twin Attack and MITM on ESP32/ESP8266.
 #Copyright © 2025 iw0雨渊. All rights reserved.
 #Version : 1.0.0
 #License : MIT License
