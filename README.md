@@ -16,6 +16,7 @@ DNS Server Based on Micropython.This project can provide assistance for DNS Spoo
 - `main_with_web.py`: 包含Web服务器的完整版本
 - `dns_server.py`: DNS服务器核心模块（已修复域名解析问题）
 - `web_server.py`: Web服务器模块
+- `dns_list.py`: DNS列表
 - `README.md`: 项目说明文档
 
 ## 使用方法
@@ -98,8 +99,7 @@ dig @192.168.4.1 example.com
 1. **DNS转发**: 添加向上游DNS服务器转发查询的功能
 2. **缓存机制**: 实现DNS查询缓存
 3. **更多记录类型**: 支持AAAA、CNAME等记录类型
-4. **配置文件**: 支持从文件加载DNS记录
-5. **安全功能**: 添加DNS查询过滤和黑名单
+4. **安全功能**: 添加DNS查询过滤和黑名单
 
 ## 许可证
 
