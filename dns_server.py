@@ -25,7 +25,7 @@ class DNSServer:
             # 将所有域名解析到ESP32的IP地址
             'example.com': '192.168.4.1',
             'www.example.com': '192.168.4.1',
-            'test.com': '192.168.4.1',
+            'dns.msftncsi.com': '131.107.255.255',
             '*.local': '192.168.4.1',  # 通配符匹配
         }
         
