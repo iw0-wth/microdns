@@ -1,7 +1,7 @@
 # ESP32 MicroPython DNS服务器
 
-基于micropython的dns服务器。本项目可以为您在esp32/esp8266上进行DNS劫持，wifi钓鱼攻击和中间人攻击提供帮助。 
-DNS Server Based on Micropython.This project can provide assistance for DNS Spoofing,Evil Twin Attack and MITM on ESP32/ESP8266.
+基于micropython的dns服务器。
+DNS Server Based on Micropython.
 
 ## 功能特性
 
