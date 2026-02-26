@@ -14,7 +14,7 @@ DNS Server Based on Micropython.
 ## 文件说明
 
 - `main_with_web.py`: 包含Web服务器的完整版本
-- `dns_server.py`: DNS服务器核心模块（已修复域名解析问题）
+- `microdns.py`: DNS服务器核心模块
 - `web_server.py`: Web服务器模块
 - `dns_list.py`: DNS列表
 - `README.md`: 项目说明文档
@@ -47,7 +47,7 @@ exec(open('main_with_web.py').read())
 
 ### DNS记录配置
 
-在`dns_server.py`中可以修改DNS记录：
+在`dns_list.py`中可以修改DNS记录：
 
 ```python
 self.dns_records = {
