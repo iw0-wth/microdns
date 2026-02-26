@@ -4,7 +4,7 @@ import time
 from machine import Pin
 import gc
 import _thread
-from dns_server import DNSServer
+from microdns import DNSServer
 from web_server import WebServer
 
 # 配置AP模式
