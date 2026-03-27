@@ -1,11 +1,11 @@
-#Author : iw0雨渊(Gitee:@wth_iw0)
+#Author : iw0(Gitee:@wth_iw0 GitHub:@iw0_wth)
 #Date : 2025.8.8
-#Description : DNS Server Based on Micropython.This project can provide assistance for DNS Spoofing,Evil Twin Attack and MITM on ESP32/ESP8266.
-#Copyright © 2025 iw0雨渊. All rights reserved.
-#Version : 1.0.0
+#Description : DNS Server Based on Micropython.
+#Copyright © 2025 iw0. All rights reserved.
+#Version : 0.0.1
 #License : MIT License
-#Contact : EMAIL
-#Contact : tianqi2023_iw0@163.com
+#Contact : EMAIL:tianqi2021_001@163.com
+#Github : https://github.com/iw0-wth
 __version__ = '0.0.1'
 import socket
 import struct
