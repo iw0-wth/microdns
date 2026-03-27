@@ -6,9 +6,9 @@
 
 "urls": [
 
-["dns_list.py", "dns_list.py"],
+["microdns.py", "microdns.py"],
 
-["microdns.py", "microdns.py"]
+["dns_list.py", "dns_list.py"]
 
 ],
 
