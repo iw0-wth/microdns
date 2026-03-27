@@ -1,0 +1,25 @@
+{
+
+"name": "microdns",
+
+"version": "0.0.1",
+
+"urls": [
+
+["dns_list.py", "dns_list.py"],
+
+["microdns.py", "microdns.py"]
+
+],
+
+"deps":[],
+
+"description":"基于micropython的dns服务器。DNS Server Based on Micropython.",
+
+"author": "iw0",
+
+"license": "MIT",
+
+"keywords": ["micropython", "web", "dns", "microdns","DNS"]
+
+}
